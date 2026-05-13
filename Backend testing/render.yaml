@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: erp-backend
+    env: node
+    buildCommand: npm install --legacy-peer-deps
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 18.17.0
+      - key: NPM_CONFIG_LEGACY_PEER_DEPS
+        value: true
